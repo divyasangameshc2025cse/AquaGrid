@@ -1,0 +1,123 @@
+{
+  "distributions": [
+    {
+      "id": "dist-north",
+      "zone": "North District",
+      "location": "North reservoir",
+      "dailyLimitLitres": 42000,
+      "allocatedLitres": 31800,
+      "status": "On track"
+    },
+    {
+      "id": "dist-central",
+      "zone": "Central District",
+      "location": "Central treatment plant",
+      "dailyLimitLitres": 36000,
+      "allocatedLitres": 33200,
+      "status": "High usage"
+    },
+    {
+      "id": "dist-south",
+      "zone": "South District",
+      "location": "South reservoir",
+      "dailyLimitLitres": 30000,
+      "allocatedLitres": 21400,
+      "status": "On track"
+    }
+  ],
+  "consumption": [
+    {
+      "id": "cons-001",
+      "date": "2026-11-27",
+      "zone": "North District",
+      "household": "North block A",
+      "litres": 18400
+    },
+    {
+      "id": "cons-002",
+      "date": "2026-11-27",
+      "zone": "Central District",
+      "household": "Central block B",
+      "litres": 22100
+    },
+    {
+      "id": "cons-003",
+      "date": "2026-11-26",
+      "zone": "South District",
+      "household": "South block C",
+      "litres": 16200
+    },
+    {
+      "date": "2026-12-01",
+      "zone": "central",
+      "household": "no 3 aaa streeet",
+      "litres": 12000,
+      "id": "c320d64a-503b-497d-ad8f-602c95503a95",
+      "createdAt": "2026-12-01T16:01:19.036Z"
+    }
+  ],
+  "usage-logs": [
+    {
+      "id": "usage-001",
+      "date": "2026-11-27T08:30:00.000Z",
+      "meterId": "MTR-1042",
+      "zone": "North District",
+      "readingLitres": 18400,
+      "note": "Morning reading"
+    },
+    {
+      "id": "usage-002",
+      "date": "2026-11-27T07:45:00.000Z",
+      "meterId": "MTR-2091",
+      "zone": "Central District",
+      "readingLitres": 22100,
+      "note": "Daily meter sync"
+    }
+  ],
+  "inspections": [
+    {
+      "id": "inspect-001",
+      "date": "2026-11-28",
+      "location": "North reservoir",
+      "type": "Reservoir inspection",
+      "status": "Scheduled",
+      "assignedTo": "Alex Morgan"
+    },
+    {
+      "id": "inspect-002",
+      "date": "2026-11-26",
+      "location": "Central treatment plant",
+      "type": "Pump maintenance",
+      "status": "Completed",
+      "assignedTo": "Jamie Lee"
+    }
+  ],
+  "bills": [
+    {
+      "id": "bill-2026-11-001",
+      "account": "AG-1001",
+      "customer": "Taylor Reed",
+      "period": "November 2026",
+      "usageLitres": 18400,
+      "amount": 36.8,
+      "dueDate": "2026-12-15",
+      "status": "Unpaid"
+    },
+    {
+      "id": "bill-2026-11-002",
+      "account": "AG-1002",
+      "customer": "Jordan Park",
+      "period": "November 2026",
+      "usageLitres": 22100,
+      "amount": 44.2,
+      "dueDate": "2026-12-15",
+      "status": "Paid"
+    }
+  ],
+  "profile": {
+    "name": "AquaGrid Administrator",
+    "email": "admin@aquagrid.local",
+    "role": "Water system administrator",
+    "organization": "AquaGrid Utilities"
+  }
+}
